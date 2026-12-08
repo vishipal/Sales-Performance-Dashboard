@@ -1,0 +1,22 @@
+# Sales Performance Dashboard – Insights Summary
+
+## 1. Sales Performance
+The dashboard displays total sales, total profit, total orders and total quantity to understand overall business performance.
+
+## 2. Category Performance
+Category-wise analysis helps identify which product categories contribute more to sales and profit.
+
+## 3. Regional Performance
+Region-wise analysis helps compare sales performance across different geographical regions.
+
+## 4. Product Performance
+Top 10 products analysis identifies products with the highest sales, while loss-making products analysis highlights products generating negative profit.
+
+## 5. Monthly Trends
+Monthly sales analysis helps understand changes in sales performance over time.
+
+## 6. Customer Segments
+Segment-wise analysis helps compare the purchasing performance of different customer groups.
+
+## Conclusion
+The dashboard provides a visual overview of retail sales performance and helps identify important business trends.

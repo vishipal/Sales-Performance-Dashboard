@@ -1,0 +1,23 @@
+              SALES PERFORMANCE DATA MODEL
+
+                  SUPERSTORE_SALES
+                ┌─────────────────────┐
+                │ R_ID                │
+                │ ORDER_ID            │
+                │ ORDER_DATE          │
+                │ SHIP_DATE           │
+                │ CUSTOMER_ID         │
+                │ CUSTOMER_NAME       │
+                │ SEGMENT             │
+                │ REGION              │
+                │ CATEGORY            │
+                │ SUB_CATEGORY        │
+                │ PRODUCT_ID          │
+                │ PRODUCT_NAME        │
+                │ SALES               │
+                │ QUANTITY            │
+                │ DISCOUNT            │
+                │ PROFIT              │
+                └─────────────────────┘
+
+             Single-table sales data model

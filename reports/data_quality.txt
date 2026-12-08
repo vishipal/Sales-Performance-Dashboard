@@ -1,0 +1,21 @@
+# Data Quality Report
+## Sales Performance Dashboard
+
+### 1. Dataset Validation
+The Sample Superstore dataset was checked before performing analysis.
+
+### 2. Data Quality Checks
+
+- **Missing Values:** Checked columns for null and missing values.
+- **Duplicate Records:** Checked for duplicate rows.
+- **Data Types:** Verified column data types.
+- **Date Validation:** Checked Order Date and Ship Date formats.
+- **Sales and Profit:** Checked numerical values for consistency.
+- **Quantity:** Checked quantity values for invalid entries.
+- **Region and Category:** Checked categorical values for consistency.
+
+### 3. Data Reconciliation
+Total sales and record counts should be compared across the original CSV file, Oracle Database and Power BI dashboard.
+
+### 4. Conclusion
+Data quality checks help ensure that the dataset is accurate, consistent and suitable for sales performance analysis.
